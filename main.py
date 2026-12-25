@@ -1,13 +1,13 @@
-"""Write a short humorous make.fun entry to /output/entry.txt."""
+"""Write a humorous entry about doomscrolling and a missed bus."""
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "I swore off sugar at 12:01, ",
-        "named the cake Kevin by 12:04, ",
-        "and by my third slice Kevin was family, ",
-        "so eating him was loyalty.",
+        "I quit doomscrolling at 12:07, ",
+        "Maya caught 46 refreshes by lunch, ",
+        "missed my bus and paid $38, ",
+        "turns out scrolling kept my promise.",
     ]
     entry = "".join(fragments)
     assert 1 <= len(entry) <= 160, len(entry)
