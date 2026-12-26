@@ -1,13 +1,13 @@
-"""Write a humorous entry about doomscrolling and a missed bus."""
+"""Write a New Year's resolution confession about befriending Gus the pigeon."""
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "I quit doomscrolling at 12:07, ",
-        "Maya caught 46 refreshes by lunch, ",
-        "missed my bus and paid $38, ",
-        "turns out scrolling kept my promise.",
+        "I quit pastries at 12:01, ",
+        "met Gus the pigeon at 12:05, ",
+        "fed him 3 rolls and spent $9, ",
+        "but leaving now would be abandonment.",
     ]
     entry = "".join(fragments)
     assert 1 <= len(entry) <= 160, len(entry)
